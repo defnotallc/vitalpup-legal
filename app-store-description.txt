@@ -1,0 +1,80 @@
+===============================================
+VITALPUP — APP STORE CONNECT COPY
+Copy-paste these directly into App Store Connect.
+===============================================
+
+--- APP NAME ---
+VitalPup
+
+--- SUBTITLE (max 30 chars) ---
+Dog Breeds, Health & Food Guide
+
+--- PROMOTIONAL TEXT (max 170 chars, can be updated without new build) ---
+The ultimate dog owner companion — 311 breeds, 63 foods rated, 50-state vaccine laws, and your dog's complete health tracker.
+
+--- DESCRIPTION ---
+VitalPup is the most comprehensive dog breed, health, and nutrition reference app available.
+
+BREED ENCYCLOPEDIA
+- 311 dog breeds from AKC, FCI, UKC, KC, CKC, ANKC, and regional kennel clubs worldwide
+- Detailed profiles: temperament, size, lifespan, energy level, grooming needs
+- Known health issues with DNA test recommendations for every breed
+- Life-stage weight profiles for 100+ major breeds
+
+VACCINE & HEALTH GUIDE
+- 11 vaccines with full AAHA/WSAVA schedules
+- Accurate rabies laws for all 50 US states
+- Breed-specific vaccine sensitivities and risk factors
+- Puppy vaccination timeline
+
+MY KENNEL
+- Create full profiles for your dogs with breed, allergies, vet info, microchip, and insurance
+- Track vaccine records with due date reminders
+- Log physical exams and weight history
+- Push notifications 14 days before and day-of vaccine due dates
+
+DOG FOOD GUIDE
+- 63 dry and wet foods rated by experts
+- Budget, mid-range, premium, and ultra-premium tiers
+- Protein, fat, and fiber analysis with pros and cons
+- Smart filtering by your dog's life stage, size, and allergies
+
+SHOP
+- Curated gear recommendations for every dog owner
+- New puppy checklist
+
+Premium: Remove all ads with a single one-time purchase. No subscriptions.
+
+--- KEYWORDS (max 100 chars, comma-separated) ---
+dog breeds,vaccine tracker,dog food guide,puppy,pet health,dog care,breed guide,kennel,vet,nutrition
+
+--- SUPPORT URL ---
+https://defnotallc.github.io/vitalpup-legal/support.html
+
+--- PRIVACY POLICY URL ---
+https://defnotallc.github.io/vitalpup-legal/privacy-policy.html
+
+--- MARKETING URL (optional) ---
+https://defnotallc.github.io/vitalpup-legal/
+
+--- COPYRIGHT ---
+© 2026 Definitely Not A LLC
+
+--- CATEGORY ---
+Primary: Reference
+Secondary: Health & Fitness
+
+--- AGE RATING ---
+4+ (no objectionable content)
+
+--- PRICE ---
+Free (with in-app purchase)
+
+--- IN-APP PURCHASE ---
+Product ID: com.defnota.PuppyPals.removeAds
+Type: Non-Consumable
+Display Name: Remove Ads
+Description: One-time purchase to permanently remove all banner and interstitial ads from VitalPup.
+
+--- REVIEW NOTES ---
+VitalPup is a reference app with no user accounts or login. The In-App Purchase "Remove Ads" can be tested by tapping "Remove Ads" on the Home tab. Ads are served via Google AdMob. Push notifications are used for vaccine due date reminders only. No server-side component — all data is stored locally on device.
