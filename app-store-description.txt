@@ -49,13 +49,13 @@ Premium: Remove all ads with a single one-time purchase. No subscriptions.
 dog breeds,vaccine tracker,dog food guide,puppy,pet health,dog care,breed guide,kennel,vet,nutrition
 
 --- SUPPORT URL ---
-https://defnotallc.github.io/vitalpup-legal/support.html
+https://github.com/defnotallc/vitalpup-legal/blob/main/SUPPORT.md
 
 --- PRIVACY POLICY URL ---
-https://defnotallc.github.io/vitalpup-legal/privacy-policy.html
+https://github.com/defnotallc/vitalpup-legal/blob/main/PRIVACY-POLICY.md
 
 --- MARKETING URL (optional) ---
-https://defnotallc.github.io/vitalpup-legal/
+https://github.com/defnotallc/vitalpup-legal
 
 --- COPYRIGHT ---
 © 2026 Definitely Not A LLC
