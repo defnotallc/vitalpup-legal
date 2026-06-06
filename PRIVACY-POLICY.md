@@ -40,7 +40,31 @@ On iOS 14.5 and later, VitalPup will request your permission before allowing thi
 
 ---
 
-## 4. Data Storage and Security
+## 4. Managing Your Ad Consent
+
+<a name="managing-your-ad-consent"></a>
+
+If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, we are required to obtain your consent before serving personalized advertisements and to provide a simple way to withdraw or change that consent at any time.
+
+### What Google AdMob collects when you consent to personalized ads
+
+When you consent to personalized advertising, Google AdMob may collect device identifiers (such as your Advertising ID), approximate location, and in-app behavior to show ads relevant to you. If you decline personalized ads, AdMob will still display ads based on context only — no personal data is used for targeting.
+
+### How to manage or revoke your consent
+
+**In the app (EEA / UK / Switzerland users):**
+Open VitalPup → tap the **Shop** tab → scroll to **Legal & Privacy** → tap **Ad Preferences**. The Google consent form will re-appear and you can update or withdraw your choices immediately. Changes take effect the next time an ad is loaded.
+
+**Via Google's tools:**
+You can also manage your Google ad settings at any time at [https://adssettings.google.com](https://adssettings.google.com).
+
+### Effect of withdrawing consent
+
+Withdrawing consent means VitalPup will no longer serve personalized ads to you. You will still see non-personalized (contextual) ads unless you have purchased the "Remove Ads" upgrade. Withdrawing consent does not affect the lawfulness of any ad processing that occurred before withdrawal.
+
+---
+
+## 5. Data Storage and Security
 
 All user-entered data (dog profiles, vaccine records, weight history, exam records) is stored locally on your device using iOS's built-in storage mechanisms. This data is:
 
@@ -53,29 +77,29 @@ We recommend keeping regular device backups through iCloud or iTunes to prevent 
 
 ---
 
-## 5. Children's Privacy
+## 6. Children's Privacy
 
 VitalPup is a general-audience reference application rated 4+ on the App Store. We do not knowingly collect personal information from children under 13. The App does not require account creation, login, or submission of any personal information to function.
 
 ---
 
-## 6. Affiliate Links
+## 7. Affiliate Links
 
 The App contains affiliate links to third-party retailers (such as Amazon). When you tap these links, you are directed to the retailer's website or app. We may earn a small commission on qualifying purchases. These retailers have their own privacy policies governing any data collected through their platforms.
 
 ---
 
-## 7. Your Rights
+## 8. Your Rights
 
-### 7.1 California Residents (CCPA/CPRA)
+### 8.1 California Residents (CCPA/CPRA)
 
 If you are a California resident, you have the right to know what personal information is collected, request deletion, and opt out of the sale or sharing of personal information. Since we do not collect, store, or sell personal information on our servers, these rights are effectively fulfilled by default. For ad-related data, you can opt out of personalized advertising through your device's ATT settings.
 
-### 7.2 European Residents (GDPR)
+### 8.2 European Residents (GDPR)
 
 If you are located in the European Economic Area (EEA), you have rights under the General Data Protection Regulation including the right to access, rectify, or erase your data, and the right to restrict or object to processing. Since all your data is stored locally on your device, you have full control over it. You can delete all App data by uninstalling VitalPup. For ad-related data processing by Google, please refer to [Google's privacy tools](https://myaccount.google.com/data-and-privacy).
 
-### 7.3 All Users
+### 8.3 All Users
 
 You can control your data at any time by:
 
@@ -86,13 +110,13 @@ You can control your data at any time by:
 
 ---
 
-## 8. Changes to This Privacy Policy
+## 9. Changes to This Privacy Policy
 
 We may update this Privacy Policy from time to time. We will notify you of material changes by updating the "Effective Date" at the top of this page. Your continued use of the App after changes constitutes acceptance of the revised policy.
 
 ---
 
-## 9. Contact Us
+## 10. Contact Us
 
 If you have any questions or concerns about this Privacy Policy, please contact us at:
 
