@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date: May 30, 2026**
+**Effective Date: December 13, 2026**
 
 Definitely Not A LLC ("we," "us," or "our") operates the VitalPup mobile application (the "App"). This Privacy Policy explains how we collect, use, and protect information when you use our App.
 
@@ -11,6 +11,14 @@ Definitely Not A LLC ("we," "us," or "our") operates the VitalPup mobile applica
 ### 1.1 Information You Provide
 
 VitalPup allows you to create dog profiles within the "My Kennel" feature. This information may include your dog's name, breed, date of birth, weight, vaccine records, veterinary information, and health notes. **All of this data is stored locally on your device only.** We do not transmit, collect, or have access to any data you enter into the App.
+
+### 1.1.1 Location
+
+If you allow location access, VitalPup uses your approximate location once to determine your state and country, so it can show vaccine and food guidance for where you live. The app converts your coordinates to a state and country using Apple's location services (reverse geocoding), which Apple handles under Apple's privacy policy. We never receive your location, and the app stores only the resulting state and country on your device. You can decline location access and choose your state manually in the App, or revoke access at any time in iOS Settings.
+
+### 1.1.2 Photos
+
+If you choose to set a profile photo for a dog, VitalPup uses the iOS photo picker to let you select an image from your photo library. The App receives only the photo you select, and it is stored on your device. We do not upload or have access to your photos.
 
 ### 1.2 Information Collected Automatically
 

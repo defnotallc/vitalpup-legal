@@ -2,7 +2,7 @@
 
 **Effective Date: May 30, 2026**
 
-This page provides detailed information about advertising in VitalPup, how ad-related data is collected, and your rights and choices. This disclosure satisfies requirements under Google AdMob's publisher policies, the EU General Data Protection Regulation (GDPR), and the California Consumer Privacy Act (CCPA/CPRA).
+This page provides detailed information about advertising in VitalPup, how ad-related data is collected, and your rights and choices. This disclosure is intended to support compliance with Google AdMob's publisher policies, the EU General Data Protection Regulation (GDPR), and the California Consumer Privacy Act (CCPA/CPRA).
 
 ---
 
