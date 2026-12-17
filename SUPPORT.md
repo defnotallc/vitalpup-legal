@@ -69,4 +69,4 @@ Absolutely! Send your suggestions to [defnota.official@gmail.com](mailto:defnota
 
 ---
 
-&copy; 2026 Definitely Not A LLC. All rights reserved.
+&copy; 2027 Definitely Not A LLC. All rights reserved.

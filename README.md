@@ -31,4 +31,4 @@ Paste these directly into App Store Connect:
 
 ---
 
-&copy; 2026 Definitely Not A LLC. All rights reserved.
+&copy; 2027 Definitely Not A LLC. All rights reserved.
