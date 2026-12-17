@@ -26,7 +26,7 @@ Paste these directly into App Store Connect:
 
 ## Contact
 
-**Email:** defnota.official@gmail.com
+**Email:** puppy@defnota.com
 **Developer:** Definitely Not A LLC
 
 ---

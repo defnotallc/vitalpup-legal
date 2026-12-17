@@ -93,5 +93,5 @@ These Terms shall be governed by and construed in accordance with the laws of th
 
 If you have any questions about these Terms, please contact us at:
 
-- **Email:** [defnota.official@gmail.com](mailto:defnota.official@gmail.com)
+- **Email:** [puppy@defnota.com](mailto:puppy@defnota.com)
 - **Developer:** Definitely Not A LLC

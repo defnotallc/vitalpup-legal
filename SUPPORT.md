@@ -2,7 +2,7 @@
 
 We're here to help. For questions, feedback, bug reports, or feature requests, please email us at:
 
-**[defnota.official@gmail.com](mailto:defnota.official@gmail.com)**
+**[puppy@defnota.com](mailto:puppy@defnota.com)**
 
 We typically respond within 48 hours.
 
@@ -49,7 +49,7 @@ Our 63-food database includes ratings from 4 to 10 based on ingredient quality, 
 
 ### Can I suggest a breed or food to add?
 
-Absolutely! Send your suggestions to [defnota.official@gmail.com](mailto:defnota.official@gmail.com). We review all feedback and prioritize additions based on user demand.
+Absolutely! Send your suggestions to [puppy@defnota.com](mailto:puppy@defnota.com). We review all feedback and prioritize additions based on user demand.
 
 ---
 
@@ -64,7 +64,7 @@ Absolutely! Send your suggestions to [defnota.official@gmail.com](mailto:defnota
 
 ## Contact
 
-- **Email:** [defnota.official@gmail.com](mailto:defnota.official@gmail.com)
+- **Email:** [puppy@defnota.com](mailto:puppy@defnota.com)
 - **Developer:** Definitely Not A LLC
 
 ---

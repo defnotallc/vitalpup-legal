@@ -95,5 +95,5 @@ VitalPup is not directed at children under 13. We do not knowingly serve persona
 
 For questions about advertising or data practices:
 
-- **Email:** [defnota.official@gmail.com](mailto:defnota.official@gmail.com)
+- **Email:** [puppy@defnota.com](mailto:puppy@defnota.com)
 - **Developer:** Definitely Not A LLC
